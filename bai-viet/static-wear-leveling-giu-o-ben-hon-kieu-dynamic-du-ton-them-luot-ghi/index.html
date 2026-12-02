@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Static wear leveling giữ ổ bền hơn kiểu dynamic dù tốn thêm lượt ghi</title>
+<meta name="description" content="Khi tìm mua hoặc nâng cấp SSD cho laptop ở tầm giá phổ thông hay trung cấp, nhiều người chỉ nhìn dung lượng và tốc độ đọc ghi mà ít để ý bộ điều khiển bên...">
+<link rel="canonical" href="https://meo-laptop-vn.github.io/bai-viet/static-wear-leveling-giu-o-ben-hon-kieu-dynamic-du-ton-them-luot-ghi/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=a665b222">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Static wear leveling giữ ổ bền hơn kiểu dynamic dù tốn thêm lượt ghi">
+<meta property="og:description" content="Khi tìm mua hoặc nâng cấp SSD cho laptop ở tầm giá phổ thông hay trung cấp, nhiều người chỉ nhìn dung lượng và tốc độ đọc ghi mà ít để ý bộ điều khiển bên...">
+<meta property="og:url" content="https://meo-laptop-vn.github.io/bai-viet/static-wear-leveling-giu-o-ben-hon-kieu-dynamic-du-ton-them-luot-ghi/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mẹo laptop hằng ngày">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Static wear leveling giữ ổ bền hơn kiểu dynamic dù tốn thêm lượt ghi", "description": "Khi tìm mua hoặc nâng cấp SSD cho laptop ở tầm giá phổ thông hay trung cấp, nhiều người chỉ nhìn dung lượng và tốc độ đọc ghi mà ít để ý bộ điều khiển bên...", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "inLanguage": "vi", "mainEntityOfPage": "https://meo-laptop-vn.github.io/bai-viet/static-wear-leveling-giu-o-ben-hon-kieu-dynamic-du-ton-them-luot-ghi/", "author": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}, "publisher": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap mast"><a class="brand" href="../../"><span class="mark" aria-hidden="true">M</span><span class="bn">Mẹo laptop hằng ngày</span></a><p class="tag">Sổ tay mẹo vặt của Lan</p></div><nav class="nav" aria-label="Chính"><div class="wrap"><a href="../../">Trang chủ</a><a href="../../#chu-de-thiet-lap">Thiết lập Windows</a><a href="../../#chu-de-phu-kien">Phụ kiện</a><a href="../../#chu-de-ho-tro">Hỗ trợ người thân</a><a href="../../#ve-blog">Về blog</a></div></nav></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Thiết lập Windows</span></p>
+<article>
+
+
+<h1>Static wear leveling giữ ổ bền hơn kiểu dynamic dù tốn thêm lượt ghi</h1>
+<p>Khi tìm mua hoặc nâng cấp SSD cho laptop ở tầm giá phổ thông hay trung cấp, nhiều người chỉ nhìn dung lượng và tốc độ đọc ghi mà ít để ý bộ điều khiển bên trong đang chia lượt ghi kiểu gì, liệu có đáng để soi kỹ không. Câu trả lời ngắn gọn là có, vì mỗi khối nhớ NAND chỉ chịu được số lần ghi xóa có hạn, nếu dồn vào một chỗ thì ổ sẽ hỏng sớm dù phần lớn dung lượng vẫn còn mới.</p>
+<p>Thuật toán <strong>wear leveling</strong> sinh ra để giải quyết đúng chuyện đó bằng cách liên tục đổi chỗ ghi, chia đều lượt ghi xóa ra các khối nhớ. Trên Windows, bạn không bật hay tắt được tính năng này vì nó chạy ngầm qua bảng ánh xạ trong bộ điều khiển, nhưng bạn xem được mức hao mòn qua thuộc tính SMART 177, 231 trên ổ SATA hoặc Percentage Used trên ổ NVMe.</p>
+<p>Nếu đặt hai cách làm phổ biến nhất lên bàn cân, kiểu <strong>dynamic</strong> chỉ xoay vòng trên các khối đang trống nên đơn giản và nhanh, còn kiểu <strong>static</strong> quét cả khối đang chứa dữ liệu để dời chỗ, giúp ổ bền đồng đều hơn dù phải đánh đổi bằng thêm lượt ghi nội bộ.</p>
+<h2 id="so-hai-cach-chia-luot-ghi-dynamic-va-static">So hai cách chia lượt ghi: dynamic và static</h2>
+<ul>
+<li><strong>Dynamic wear leveling:</strong> Theo tài liệu của Transcend và Dell, kiểu này chạy mỗi khi bộ đệm ghi đẩy xuống chip nhớ, chỉ chọn những khối đang trống có số lần xóa thấp hơn để ghi vào. Cách này nhẹ nhàng, không làm vướng dữ liệu cũ. Nhưng Innodisk chỉ ra một nhược điểm thực tế: những khối chứa tệp nằm im lâu ngày bị bỏ ngoài vòng luân phiên, trong khi nhóm khối trống cứ bị ghi đè liên tục, tạo ra cảnh chỗ mòn nhanh chỗ còn nguyên.</li>
+<li><strong>Static wear leveling:</strong> Kiểu này mở rộng phạm vi ra toàn bộ khối trong một chip flash, gồm cả khối trống lẫn khối đã có dữ liệu. Bộ điều khiển sẽ chủ động dời các tệp ít thay đổi (như thư viện ảnh hay bộ cài phần mềm) sang khối đã mòn hơn, nhường khối còn mới cho dữ liệu hay thay đổi như tệp nhật ký hay bộ đệm trình duyệt. Nhờ vậy độ bền cả ổ đều hơn, nhưng nhược điểm là mỗi lần dời dữ liệu lại phát sinh thêm một lượt ghi nội bộ.</li>
+</ul>
+<p>Ngoài ra còn có kiểu <strong>global</strong>, mở rộng phạm vi ra mọi khối trên tất cả các chip của ổ để tránh một chip mòn trước các chip còn lại trên SSD dung lượng lớn, nhưng cách này đòi hỏi bộ điều khiển mạnh hơn. Trong thực tế, Dell xác nhận ổ SSD của hãng dùng kết hợp cả dynamic lẫn static tùy theo firmware.</p>
+<h2 id="cach-kiem-tra-nhanh-tren-windows-de-dung-o-ben-hon">Cách kiểm tra nhanh trên Windows để dùng ổ bền hơn</h2>
+<p>Dù thuật toán chia lượt ghi chạy hoàn toàn bên trong ổ, bạn vẫn có thể kiểm tra xem hệ thống có đang hỗ trợ tốt cho bộ điều khiển hay không qua vài bước ghi chú nhanh:</p>
+<ul>
+<li>Mở Command Prompt trên Windows và gõ lệnh `fsutil behavior query DisableDeleteNotify`. Nếu kết quả trả về là `0` nghĩa là tính năng TRIM đang bật, giúp bộ điều khiển biết trang nào đã xóa để không chép dữ liệu rác sang khối mới. Nếu ra `1` là đang tắt.</li>
+<li>Theo dõi mức độ hao mòn định kỳ bằng các phần mềm đọc SMART: tìm mã 177, 231 nếu dùng ổ SATA, hoặc mục Percentage Used nếu là ổ NVMe, như hướng dẫn chi tiết trên <a href="https://laptopspot.vn/wear-leveling-co-che-can-bang-do-mon-ssd/"><strong>LaptopSpot</strong></a>.</li>
+</ul>
+<p>Ghi nhớ nhỏ cho lần sau: đừng để ổ SSD đầy sát nút trong thời gian dài, vì khi thiếu khối trống để xoay vòng, cả thuật toán chia lượt ghi lẫn tính năng dọn rác đều bị bó tay và ổ sẽ xuống sức rất nhanh.</p>
+<p class="gia">Đăng ngày 02/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../huong-dan-nguoi-than-dung-laptop-tu-xa-quick-assist-va-cai-dat-de-doc/">Hướng dẫn người thân dùng laptop từ xa - Quick Assist và cài đặt dễ đọc</a></li>
+<li><a href="../bo-phu-kien-hoc-thiet-ke-tren-laptop-bang-ve-numpad-canva/">Bộ phụ kiện học thiết kế trên laptop - bảng vẽ, phím số và Canva</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">L</span><h2 class="w-t">Lan</h2><p>Mình ghi lại các mẹo dùng laptop Windows 11, viết từng bước và có bảng đối chiếu.</p><a class="more" href="../../#ve-blog">Về blog</a></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-thiet-lap"><span>Thiết lập Windows</span></a></li><li><a href="../../#chu-de-phu-kien"><span>Phụ kiện</span></a></li><li><a href="../../#chu-de-ho-tro"><span>Hỗ trợ người thân</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p class="fn">Mẹo laptop hằng ngày</p><p>Blog cá nhân của Lan, ghi lại mẹo dùng laptop Windows 11 cho máy đời 2025 và 2026.</p><p class="sm">Năm 2026. Nội dung viết lại từ tài liệu công khai.</p></div></footer>
+</body>
+</html>
