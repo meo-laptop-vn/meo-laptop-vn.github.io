@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đổi DNS sang 1.1.1.1 trên Windows 11 chỉ sửa lỗi mở trang chậm</title>
+<meta name="description" content="Đang ngồi làm việc, gõ địa chỉ web vào trình duyệt mà vòng xoay cứ quay vài giây mới hiện trang, trong khi tải tệp vẫn chạy vù vù. Lúc này, đổi DNS trên...">
+<link rel="canonical" href="https://meo-laptop-vn.github.io/bai-viet/doi-dns-sang-1-1-1-1-tren-windows-11-chi-sua-loi-mo-trang-cham/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=a665b222">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đổi DNS sang 1.1.1.1 trên Windows 11 chỉ sửa lỗi mở trang chậm">
+<meta property="og:description" content="Đang ngồi làm việc, gõ địa chỉ web vào trình duyệt mà vòng xoay cứ quay vài giây mới hiện trang, trong khi tải tệp vẫn chạy vù vù. Lúc này, đổi DNS trên...">
+<meta property="og:url" content="https://meo-laptop-vn.github.io/bai-viet/doi-dns-sang-1-1-1-1-tren-windows-11-chi-sua-loi-mo-trang-cham/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mẹo laptop hằng ngày">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Đổi DNS sang 1.1.1.1 trên Windows 11 chỉ sửa lỗi mở trang chậm", "description": "Đang ngồi làm việc, gõ địa chỉ web vào trình duyệt mà vòng xoay cứ quay vài giây mới hiện trang, trong khi tải tệp vẫn chạy vù vù. Lúc này, đổi DNS trên...", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "inLanguage": "vi", "mainEntityOfPage": "https://meo-laptop-vn.github.io/bai-viet/doi-dns-sang-1-1-1-1-tren-windows-11-chi-sua-loi-mo-trang-cham/", "author": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}, "publisher": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap mast"><a class="brand" href="../../"><span class="mark" aria-hidden="true">M</span><span class="bn">Mẹo laptop hằng ngày</span></a><p class="tag">Sổ tay mẹo vặt của Lan</p></div><nav class="nav" aria-label="Chính"><div class="wrap"><a href="../../">Trang chủ</a><a href="../../#chu-de-thiet-lap">Thiết lập Windows</a><a href="../../#chu-de-phu-kien">Phụ kiện</a><a href="../../#chu-de-ho-tro">Hỗ trợ người thân</a><a href="../../#ve-blog">Về blog</a></div></nav></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Thiết lập Windows</span></p>
+<article>
+
+
+<h1>Đổi DNS sang 1.1.1.1 trên Windows 11 chỉ sửa lỗi mở trang chậm</h1>
+<p>Đang ngồi làm việc, gõ địa chỉ web vào trình duyệt mà vòng xoay cứ quay vài giây mới hiện trang, trong khi tải tệp vẫn chạy vù vù. Lúc này, đổi DNS trên laptop là cách xử lý gọn nhất để hết cảnh chờ đợi.</p>
+<p>Nếu cần làm ngay: trên Windows 11, bạn vào <strong>Settings</strong>, tìm mục <strong>DNS server assignment</strong>, chuyển sang <strong>Manual</strong> rồi điền <strong>1.1.1.1</strong> hoặc <strong>8.8.8.8</strong>, kèm bật <strong>DNS over HTTPS</strong>. Còn trên Windows 10, bạn phải mở <strong>Control Panel</strong>, vào phần thuộc tính <strong>IPv4</strong> để nhập tay và bản Windows này không có sẵn tính năng mã hoá truy vấn.</p>
+<p>Nói thẳng để khỏi mất công kỳ vọng: đổi DNS chỉ giúp bước tìm đường tới trang web nhanh hơn, hoàn toàn không làm tăng băng thông hay kéo tốc độ tải tệp, độ nét video và độ trễ khi chơi game đi lên.</p>
+<h2 id="vi-sao-doi-dns-chi-chua-duoc-benh-mo-trang-cham">Vì sao đổi DNS chỉ chữa được bệnh mở trang chậm</h2>
+<p>Laptop không hiểu chữ cái, nó cần địa chỉ IP để kết nối. Khi bạn gõ tên miền, Windows sẽ kiểm tra bộ nhớ đệm của dịch vụ DNS Client (nơi lưu các mục từ tệp Hosts và những trang vừa vào). Nếu chưa có, máy mới gửi yêu cầu ra máy chủ phân giải đệ quy.</p>
+<p>Máy chủ này đi hỏi lần lượt từ 13 loại root nameserver (với hơn 600 bản sao toàn cầu), qua máy chủ tên miền cấp một như .com hay .vn, rồi mới tới nơi giữ bản ghi gốc để lấy IP trả về. Một khi trình duyệt đã cầm được IP trong tay, mọi dữ liệu web, video hay trận game đều chạy thẳng qua đường truyền nhà mạng, không ghé qua máy chủ DNS nữa.</p>
+<h2 id="so-hai-cach-doi-dns-tren-windows-11-va-windows-10">So hai cách đổi DNS trên Windows 11 và Windows 10</h2>
+<p>Cùng một việc đổi máy chủ phân giải, cách làm trên hai đời Windows khác nhau rõ về độ tiện và độ an toàn:</p>
+<ul>
+<li><strong>Làm trên Windows 11 (nhanh và kín hơn):</strong> Chỉnh trực tiếp trong Settings, chọn Manual rồi bật <strong>DNS over HTTPS (DoH)</strong>. Toàn bộ truy vấn được bọc trong lưu lượng HTTPS, tránh bị kẻ gian giả mạo hoặc sửa đổi giữa đường. Cách này hợp với người hay dùng Wi-Fi công cộng.</li>
+<li><strong>Làm trên Windows 10 (thuần tuý hơn):</strong> Phải chui vào thuộc tính IPv4 trong Control Panel và chấp nhận không có DoH mặc định. Cách này vẫn giải quyết tốt lỗi phân giải chậm của router nhà mạng, hợp với máy cũ chưa lên Windows 11.</li>
+</ul>
+<p>Nếu ưu tiên bảo mật và lọc rác, bạn có thể chọn <strong>9.9.9.9</strong> của Quad9 để chặn tên miền chứa mã độc, hoặc dùng bộ <strong>1.1.1.1 for Families</strong> của Cloudflare (<strong>1.1.1.2</strong> chặn mã độc, <strong>1.1.1.3</strong> chặn thêm nội dung người lớn cho máy trẻ nhỏ). Chi tiết từng bước thiết lập và cách kiểm tra lại bằng lệnh nslookup, ipconfig đã được ghi lại đầy đủ trên <a href="https://laptopspot.vn/doi-dns-laptop-windows-11-10-dns-over-https/"><strong>laptopspot.vn</strong></a> để bạn đối chiếu khi cần.</p>
+<h2 id="khi-nao-doi-dns-la-vo-ich">Khi nào đổi DNS là vô ích</h2>
+<p>Đừng tốn thời gian đổi DNS nếu bạn gặp tình trạng tải tệp chậm, xem video bị giật hoặc chơi game trực tuyến bị giật lag giữa trận. Những thứ đó do gói cước đường truyền và máy chủ game quyết định, DNS chỉ tham gia đúng lúc ứng dụng tìm địa chỉ máy chủ ban đầu.</p>
+<h2 id="checklist-kiem-tra-nhanh-truoc-khi-doi">Checklist kiểm tra nhanh trước khi đổi</h2>
+<ul>
+<li><strong>Thử mở trang lần hai:</strong> Nếu lần đầu quay lâu nhưng các lần sau bật lên ngay, bộ nhớ đệm DNS Client đã lưu xong, lỗi nằm ở máy chủ phân giải cũ phản hồi chậm và bạn nên đổi.</li>
+<li><strong>Kiểm tra ứng dụng nhắn tin:</strong> Nếu web báo không tìm thấy máy chủ mà app nhắn tin vẫn gửi nhận bình thường, đường truyền không đứt, đổi sang <strong>1.1.1.1</strong> hoặc <strong>8.8.8.8</strong> sẽ xử lý được.</li>
+<li><strong>Xem lại phiên bản Windows:</strong> Máy chạy Windows 10 sẽ không bật được DoH trong cài đặt mạng mặc định, cần cân nhắc nếu bạn đòi hỏi mã hoá truy vấn DNS.</li>
+</ul>
+<p class="gia">Đăng ngày 04/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../huong-dan-nguoi-than-dung-laptop-tu-xa-quick-assist-va-cai-dat-de-doc/">Hướng dẫn người thân dùng laptop từ xa - Quick Assist và cài đặt dễ đọc</a></li>
+<li><a href="../bo-phu-kien-hoc-thiet-ke-tren-laptop-bang-ve-numpad-canva/">Bộ phụ kiện học thiết kế trên laptop - bảng vẽ, phím số và Canva</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">L</span><h2 class="w-t">Lan</h2><p>Mình ghi lại các mẹo dùng laptop Windows 11, viết từng bước và có bảng đối chiếu.</p><a class="more" href="../../#ve-blog">Về blog</a></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-thiet-lap"><span>Thiết lập Windows</span></a></li><li><a href="../../#chu-de-phu-kien"><span>Phụ kiện</span></a></li><li><a href="../../#chu-de-ho-tro"><span>Hỗ trợ người thân</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p class="fn">Mẹo laptop hằng ngày</p><p>Blog cá nhân của Lan, ghi lại mẹo dùng laptop Windows 11 cho máy đời 2025 và 2026.</p><p class="sm">Năm 2026. Nội dung viết lại từ tài liệu công khai.</p></div></footer>
+</body>
+</html>
