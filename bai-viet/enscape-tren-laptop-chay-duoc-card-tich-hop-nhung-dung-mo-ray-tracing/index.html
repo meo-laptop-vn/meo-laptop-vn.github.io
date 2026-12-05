@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enscape trên laptop chạy được card tích hợp nhưng đừng mơ ray tracing</title>
+<meta name="description" content="Laptop card tích hợp hoặc card rời 4GB VRAM có gánh nổi Enscape để làm đồ án kiến trúc không? Câu trả lời ngắn gọn là chạy được ở mức xem mô hình, nhưng...">
+<link rel="canonical" href="https://meo-laptop-vn.github.io/bai-viet/enscape-tren-laptop-chay-duoc-card-tich-hop-nhung-dung-mo-ray-tracing/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=a665b222">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Enscape trên laptop chạy được card tích hợp nhưng đừng mơ ray tracing">
+<meta property="og:description" content="Laptop card tích hợp hoặc card rời 4GB VRAM có gánh nổi Enscape để làm đồ án kiến trúc không? Câu trả lời ngắn gọn là chạy được ở mức xem mô hình, nhưng...">
+<meta property="og:url" content="https://meo-laptop-vn.github.io/bai-viet/enscape-tren-laptop-chay-duoc-card-tich-hop-nhung-dung-mo-ray-tracing/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mẹo laptop hằng ngày">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Enscape trên laptop chạy được card tích hợp nhưng đừng mơ ray tracing", "description": "Laptop card tích hợp hoặc card rời 4GB VRAM có gánh nổi Enscape để làm đồ án kiến trúc không? Câu trả lời ngắn gọn là chạy được ở mức xem mô hình, nhưng...", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "inLanguage": "vi", "mainEntityOfPage": "https://meo-laptop-vn.github.io/bai-viet/enscape-tren-laptop-chay-duoc-card-tich-hop-nhung-dung-mo-ray-tracing/", "author": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}, "publisher": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap mast"><a class="brand" href="../../"><span class="mark" aria-hidden="true">M</span><span class="bn">Mẹo laptop hằng ngày</span></a><p class="tag">Sổ tay mẹo vặt của Lan</p></div><nav class="nav" aria-label="Chính"><div class="wrap"><a href="../../">Trang chủ</a><a href="../../#chu-de-thiet-lap">Thiết lập Windows</a><a href="../../#chu-de-phu-kien">Phụ kiện</a><a href="../../#chu-de-ho-tro">Hỗ trợ người thân</a><a href="../../#ve-blog">Về blog</a></div></nav></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Thiết lập Windows</span></p>
+<article>
+
+
+<h1>Enscape trên laptop chạy được card tích hợp nhưng đừng mơ ray tracing</h1>
+<p>Laptop card tích hợp hoặc card rời 4GB VRAM có gánh nổi Enscape để làm đồ án kiến trúc không? Câu trả lời ngắn gọn là chạy được ở mức xem mô hình, nhưng muốn làm việc mượt và bật ray tracing phần cứng thì máy bắt buộc phải có card đồ họa rời.</p>
+<p>Theo yêu cầu hệ thống của Chaos, Enscape cần card rời từ 4GB VRAM hỗ trợ Vulkan 1.1 ở mức tối thiểu, nâng lên 8GB VRAM cho dự án lớn và 12GB nếu dùng kính VR. Mọi phép tính render thời gian thực đều dồn lên GPU có VRAM riêng, còn CPU tốt chủ yếu giúp nạp mô hình nhanh hơn.</p>
+<p>Khi gặp cảnh giật hình, mất bóng đổ hay cửa sổ render tự đóng, nguyên nhân thường nằm ở việc phần mềm CAD đang chạy nhầm bằng GPU tích hợp, tràn VRAM hoặc thiếu driver tương thích. Dưới đây là sổ tay kiểm tra nhanh theo từng triệu chứng.</p>
+<p>Vấn đề này bên <a href="https://www.reviewlaptop.vn/top-5-laptop-workstation-sinh-vien-kien-truc/"><strong>ReviewLaptop</strong></a> cũng có một bài mổ xẻ riêng, ai cần chi tiết hơn thì đọc thêm ở đó.</p>
+<h2 id="mo-mo-hinh-giat-khung-hinh-xoay-camera-khung">Mở mô hình giật khung hình, xoay camera khựng</h2>
+<ul>
+<li><strong>Kiểm gì trước:</strong> Xem phần mềm CAD (SketchUp, Revit, Rhino, Archicad, Vectorworks) đang nhận card rời hay card tích hợp. Nếu dùng máy hai GPU, plugin của Enscape chỉ chạy trên một GPU duy nhất.</li>
+<li><strong>Làm gì sau:</strong> Ép ứng dụng CAD chạy bằng card đồ họa rời. Nếu đang tìm máy phân khúc phổ thông, mốc tối thiểu là card 4GB VRAM như Intel Arc A310 (băng thông 124 GB/s, đạt 3269 điểm Time Spy). Muốn xoay cảnh dự án lớn mượt mà ở tầm trung cấp đến cao cấp, nên nhắm tới mức 8GB VRAM như GeForce RTX 3070 Ti Laptop GPU (5888 nhân CUDA, băng thông 512 GB/s, đạt 10462 điểm Time Spy).</li>
+</ul>
+<h2 id="bong-do-bien-mat-hoac-khong-bat-duoc-ray-tracing-phan-cung">Bóng đổ biến mất hoặc không bật được ray tracing phần cứng</h2>
+<ul>
+<li><strong>Kiểm gì trước:</strong> Mở thẻ Rendering trong Enscape xem tùy chọn ray tracing phần cứng có bị khóa hay không, đồng thời kiểm tra lại phần cứng máy có VRAM riêng hay đang dùng bộ nhớ chia sẻ.</li>
+<li><strong>Làm gì sau:</strong> Bật ray tracing phần cứng ở thẻ Rendering nếu máy có card rời đạt chuẩn. Trường hợp máy chỉ có card tích hợp đời mới như Intel thế hệ 13 (UHD Graphics 64EU trở lên), AMD Radeon 660M (1535 điểm Time Spy) hoặc Radeon 740M (1527 điểm Time Spy), bạn vẫn mở xem mô hình được nhưng phải chấp nhận đánh đổi: ray tracing phần cứng và VR không chạy trên nhóm máy này.</li>
+</ul>
+<h2 id="cua-so-render-tu-dong-hoac-bao-loi-khi-khoi-dong">Cửa sổ render tự đóng hoặc báo lỗi khi khởi động</h2>
+<ul>
+<li><strong>Kiểm gì trước:</strong> Kiểm tra dung lượng VRAM xem có bị tràn khi mở file nặng không, đối chiếu phiên bản driver GPU (cần bản mới hoặc bản Chaos khuyến nghị) và các gói phụ trợ gồm .NET Framework 4.5.2 trở lên, Visual C++ 2015–2019 Redistributable cùng Vulkan Runtime.</li>
+<li><strong>Làm gì sau:</strong> Cài đủ gói phụ trợ mà bộ cài nhắc, cập nhật driver và bỏ chọn các phần mềm CAD không dùng tới khi cài plugin. Khi đối chiếu lỗi, có thể xem thêm hướng dẫn chi tiết trên <a href="https://laptopspot.vn/enscape-tren-laptop-gpu-ray-tracing-sua-loi/"><strong>LaptopSpot</strong></a> để rà lại bảng tương thích. Cần lưu ý vài giới hạn thực tế: Revit LT không được hỗ trợ, GPU Radeon 6000 bản mobile bị xếp vào nhóm không hỗ trợ, và Windows 11 trên ARM hiện chưa chạy chính thức.</li>
+</ul>
+<p><strong>Nguyên tắc chọn máy đỡ hớ tiền:</strong> Đừng nhìn tên card bản desktop trên bảng cấu hình rồi tưởng laptop mạnh y hệt, vì GPU laptop bị giới hạn công suất theo từng hãng máy. Cứ lấy dung lượng VRAM làm mốc đối chiếu chính: 4GB là ngưỡng chống cháy, còn 8GB VRAM mới là mức đáng tiền để làm đồ án dài hơi.</p>
+<p>Quay lại câu hỏi ban đầu về chuyện gánh Enscape: card tích hợp hay 4GB VRAM chỉ giúp bạn mở bài lên xem cho kịp tiến độ, còn muốn làm nghề ổn định và bật đủ ray tracing, hãy đầu tư thẳng laptop có card rời từ 8GB VRAM ngay từ đầu.</p>
+<p class="gia">Đăng ngày 05/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../doi-dns-sang-1-1-1-1-tren-windows-11-chi-sua-loi-mo-trang-cham/">Đổi DNS sang 1.1.1.1 trên Windows 11 chỉ sửa lỗi mở trang chậm</a></li>
+<li><a href="../core-ultra-x7-358h-co-dang-bo-tien-hon-ban-thuong-khong/">Core Ultra X7 358H có đáng bỏ tiền hơn bản thường không?</a></li>
+<li><a href="../static-wear-leveling-giu-o-ben-hon-kieu-dynamic-du-ton-them-luot-ghi/">Static wear leveling giữ ổ bền hơn kiểu dynamic dù tốn thêm lượt ghi</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">L</span><h2 class="w-t">Lan</h2><p>Mình ghi lại các mẹo dùng laptop Windows 11, viết từng bước và có bảng đối chiếu.</p><a class="more" href="../../#ve-blog">Về blog</a></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-thiet-lap"><span>Thiết lập Windows</span></a></li><li><a href="../../#chu-de-phu-kien"><span>Phụ kiện</span></a></li><li><a href="../../#chu-de-ho-tro"><span>Hỗ trợ người thân</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p class="fn">Mẹo laptop hằng ngày</p><p>Blog cá nhân của Lan, ghi lại mẹo dùng laptop Windows 11 cho máy đời 2025 và 2026.</p><p class="sm">Năm 2026. Nội dung viết lại từ tài liệu công khai.</p></div></footer>
+</body>
+</html>
