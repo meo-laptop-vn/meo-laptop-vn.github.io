@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cập nhật firmware SSD khi máy lỗi chứ đừng bấm bừa</title>
+<meta name="description" content="Muốn cập nhật firmware SSD mà không bay sạch dữ liệu, bạn phải làm đúng ba bước trước khi bấm nút: sao lưu toàn bộ file quan trọng, cắm sạc cho laptop và...">
+<link rel="canonical" href="https://meo-laptop-vn.github.io/bai-viet/cap-nhat-firmware-ssd-khi-may-loi-chu-dung-bam-bua/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=a665b222">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cập nhật firmware SSD khi máy lỗi chứ đừng bấm bừa">
+<meta property="og:description" content="Muốn cập nhật firmware SSD mà không bay sạch dữ liệu, bạn phải làm đúng ba bước trước khi bấm nút: sao lưu toàn bộ file quan trọng, cắm sạc cho laptop và...">
+<meta property="og:url" content="https://meo-laptop-vn.github.io/bai-viet/cap-nhat-firmware-ssd-khi-may-loi-chu-dung-bam-bua/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mẹo laptop hằng ngày">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cập nhật firmware SSD khi máy lỗi chứ đừng bấm bừa", "description": "Muốn cập nhật firmware SSD mà không bay sạch dữ liệu, bạn phải làm đúng ba bước trước khi bấm nút: sao lưu toàn bộ file quan trọng, cắm sạc cho laptop và...", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "vi", "mainEntityOfPage": "https://meo-laptop-vn.github.io/bai-viet/cap-nhat-firmware-ssd-khi-may-loi-chu-dung-bam-bua/", "author": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}, "publisher": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap mast"><a class="brand" href="../../"><span class="mark" aria-hidden="true">M</span><span class="bn">Mẹo laptop hằng ngày</span></a><p class="tag">Sổ tay mẹo vặt của Lan</p></div><nav class="nav" aria-label="Chính"><div class="wrap"><a href="../../">Trang chủ</a><a href="../../#chu-de-thiet-lap">Thiết lập Windows</a><a href="../../#chu-de-phu-kien">Phụ kiện</a><a href="../../#chu-de-ho-tro">Hỗ trợ người thân</a><a href="../../#ve-blog">Về blog</a></div></nav></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Thiết lập Windows</span></p>
+<article>
+
+
+<h1>Cập nhật firmware SSD khi máy lỗi chứ đừng bấm bừa</h1>
+<p>Muốn cập nhật firmware SSD mà không bay sạch dữ liệu, bạn phải làm đúng ba bước trước khi bấm nút: sao lưu toàn bộ file quan trọng, cắm sạc cho laptop và tạm dừng BitLocker. Xong xuôi mới mở Samsung Magician nếu dùng ổ Samsung, hoặc WD Dashboard nếu dùng ổ WD và SanDisk.</p>
+<p>Nhiều người cứ thấy phần mềm báo có bản mới là bấm nâng cấp ngay, nhưng hướng dẫn cài đặt Magician 9.0 ghi rất rõ: việc ghi firmware luôn đi kèm rủi ro mất dữ liệu. Với ổ OEM đi kèm sẵn theo máy, bạn còn không dùng được phần mềm của hãng chip nhớ mà phải tải gói firmware từ trang hỗ trợ của hãng laptop.</p>
+<p>Dưới đây là sổ tay kiểm tra nhanh theo từng triệu chứng thực tế để bạn biết lúc nào nên động vào firmware, lúc nào nên để yên.</p>
+<h2 id="o-thinh-thoang-khong-nhan-hoac-dinh-man-hinh-xanh">Ổ thỉnh thoảng không nhận hoặc dính màn hình xanh</h2>
+<ul>
+<li><strong>Kiểm tra trước:</strong> Mở Task Manager bằng tổ hợp `Ctrl + Shift + Esc`, sang thẻ Performance rồi bấm vào `Disk 0` (hoặc `Disk 1` nếu máy gắn hai ổ) để xem đúng tên mẫu SSD ở góc trên bên phải. Tiếp theo, mở Terminal (Admin) trên Windows 11 hoặc Windows PowerShell (Admin) trên Windows 10, chạy lệnh `Get-PhysicalDisk | Select-Object FriendlyName, FirmwareVersion` để lấy chuỗi phiên bản hiện tại.</li>
+<li><strong>Làm gì sau:</strong> Đối chiếu chuỗi đó với ghi chú của hãng. Nếu bạn dùng Samsung 990 PRO bị lỗi không nhận ổ hoặc màn hình xanh, bản `7B2QJXD7` (tháng 9/2025) xử lý đúng lỗi này, còn bản `8B2QJXD7` (tháng 12/2025) cải thiện độ ổn định khi đọc. Nếu bạn dùng ổ 2TB của Western Digital như WD_BLACK SN770, WD Blue SN580, WD Blue SN5000 hay SanDisk Extreme M.2 và bị màn hình xanh sau khi lên Windows 11 bản 24H2 (do vùng Host Memory Buffer bị cấp phát sai, theo Tom&#x27;s Hardware ngày 17/10/2024), hãy cập nhật các bản `731130WD`, `281050WD` hoặc `291020WD` tùy mẫu qua WD Dashboard.</li>
+</ul>
+<h2 id="phan-mem-bao-nhiet-do-cao-hoac-duong-truyen-chap-chon">Phần mềm báo nhiệt độ cao hoặc đường truyền chập chờn</h2>
+<ul>
+<li><strong>Kiểm tra trước:</strong> Xem lại đúng dòng ổ và mã firmware đang chạy bằng lệnh PowerShell ở trên, tránh đoán mò.</li>
+<li><strong>Làm gì sau:</strong> Với Samsung 990 PRO gặp tình trạng báo nhiệt độ cao trên Magician, bản `4B2QJXD7` xử lý phần hiển thị này. Với 990 EVO bị chập chờn đường truyền hoặc kén driver VMD, bản `1B2QKXJ7` (tháng 5/2025) giúp ổn định hơn; còn 990 EVO Plus có bản `2B2QKXG7` (tháng 12/2024) để tương thích tốt hơn với một số hệ thống đời mới. Nếu bạn muốn xem thêm bảng mã ISO và cách xử lý khi cập nhật thất bại, bài hướng dẫn trên <a href="https://laptopspot.vn/cap-nhat-firmware-ssd-samsung-magician-wd-dashboard/"><strong>LaptopSpot</strong></a> có ghi khá kỹ từng bước.</li>
+</ul>
+<h2 id="o-dang-chay-binh-thuong-nhung-thay-co-ban-moi">Ổ đang chạy bình thường nhưng thấy có bản mới</h2>
+<ul>
+<li><strong>Kiểm tra trước:</strong> Xem ghi chú phát hành trên trang của hãng. Điểm trừ thực tế là nhiều mẫu phổ biến như Samsung 980 PRO (`5B2QGXA7`), 980 (`3B4QFXO7`) hay 970 EVO Plus (`4B2QEXM7`) không hề có ghi chú sửa lỗi gì trên trang tải về.</li>
+<li><strong>Làm gì sau:</strong> Nguyên tắc thực dụng là chỉ cập nhật khi ghi chú nhắc đúng mẫu ổ và đúng lỗi bạn đang gặp, hoặc hãng yêu cầu nâng cấp để tương thích bản Windows mới. Nếu máy đang chạy ổn định, đừng mạo hiểm dữ liệu chỉ để chạy theo số phiên bản.</li>
+</ul>
+<p>Nếu buộc phải nâng cấp, hãy nhớ lại cảnh báo rủi ro mất dữ liệu ngay trong tài liệu của Magician 9.0 trước khi bấm nút cuối cùng.</p>
+<p class="gia">Đăng ngày 06/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../enscape-tren-laptop-chay-duoc-card-tich-hop-nhung-dung-mo-ray-tracing/">Enscape trên laptop chạy được card tích hợp nhưng đừng mơ ray tracing</a></li>
+<li><a href="../doi-dns-sang-1-1-1-1-tren-windows-11-chi-sua-loi-mo-trang-cham/">Đổi DNS sang 1.1.1.1 trên Windows 11 chỉ sửa lỗi mở trang chậm</a></li>
+<li><a href="../core-ultra-x7-358h-co-dang-bo-tien-hon-ban-thuong-khong/">Core Ultra X7 358H có đáng bỏ tiền hơn bản thường không?</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">L</span><h2 class="w-t">Lan</h2><p>Mình ghi lại các mẹo dùng laptop Windows 11, viết từng bước và có bảng đối chiếu.</p><a class="more" href="../../#ve-blog">Về blog</a></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-thiet-lap"><span>Thiết lập Windows</span></a></li><li><a href="../../#chu-de-phu-kien"><span>Phụ kiện</span></a></li><li><a href="../../#chu-de-ho-tro"><span>Hỗ trợ người thân</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p class="fn">Mẹo laptop hằng ngày</p><p>Blog cá nhân của Lan, ghi lại mẹo dùng laptop Windows 11 cho máy đời 2025 và 2026.</p><p class="sm">Năm 2026. Nội dung viết lại từ tài liệu công khai.</p></div></footer>
+</body>
+</html>
