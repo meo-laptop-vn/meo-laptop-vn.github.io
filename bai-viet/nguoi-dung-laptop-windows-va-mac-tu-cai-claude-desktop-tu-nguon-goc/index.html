@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Người dùng laptop Windows và Mac tự cài Claude Desktop từ nguồn gốc</title>
+<meta name="description" content="Dùng bản web thì mở trình duyệt là xong nhưng không chạm được vào tệp trên ổ cứng, còn cài Claude Desktop lên máy thì tiện hơn hẳn nhưng lại kén hệ điều...">
+<link rel="canonical" href="https://meo-laptop-vn.github.io/bai-viet/nguoi-dung-laptop-windows-va-mac-tu-cai-claude-desktop-tu-nguon-goc/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=a665b222">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Người dùng laptop Windows và Mac tự cài Claude Desktop từ nguồn gốc">
+<meta property="og:description" content="Dùng bản web thì mở trình duyệt là xong nhưng không chạm được vào tệp trên ổ cứng, còn cài Claude Desktop lên máy thì tiện hơn hẳn nhưng lại kén hệ điều...">
+<meta property="og:url" content="https://meo-laptop-vn.github.io/bai-viet/nguoi-dung-laptop-windows-va-mac-tu-cai-claude-desktop-tu-nguon-goc/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mẹo laptop hằng ngày">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Người dùng laptop Windows và Mac tự cài Claude Desktop từ nguồn gốc", "description": "Dùng bản web thì mở trình duyệt là xong nhưng không chạm được vào tệp trên ổ cứng, còn cài Claude Desktop lên máy thì tiện hơn hẳn nhưng lại kén hệ điều...", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "vi", "mainEntityOfPage": "https://meo-laptop-vn.github.io/bai-viet/nguoi-dung-laptop-windows-va-mac-tu-cai-claude-desktop-tu-nguon-goc/", "author": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}, "publisher": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap mast"><a class="brand" href="../../"><span class="mark" aria-hidden="true">M</span><span class="bn">Mẹo laptop hằng ngày</span></a><p class="tag">Sổ tay mẹo vặt của Lan</p></div><nav class="nav" aria-label="Chính"><div class="wrap"><a href="../../">Trang chủ</a><a href="../../#chu-de-thiet-lap">Thiết lập Windows</a><a href="../../#chu-de-phu-kien">Phụ kiện</a><a href="../../#chu-de-ho-tro">Hỗ trợ người thân</a><a href="../../#ve-blog">Về blog</a></div></nav></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Thiết lập Windows</span></p>
+<article>
+
+
+<h1>Người dùng laptop Windows và Mac tự cài Claude Desktop từ nguồn gốc</h1>
+<p>Dùng bản web thì mở trình duyệt là xong nhưng không chạm được vào tệp trên ổ cứng, còn cài <strong>Claude Desktop</strong> lên máy thì tiện hơn hẳn nhưng lại kén hệ điều hành và quyền quản trị. Nếu bạn đang tìm chỗ tải chuẩn và cách cài không dính lỗi, câu trả lời ngắn gọn nằm ngay ở nguồn chính thức của Anthropic tại claude.com/download (hoặc claude.ai/download tự chuyển hướng về đây). Bạn chỉ cần máy chạy Windows 10 trở lên, macOS 13 (Ventura) trở lên, hoặc Linux bản beta (Ubuntu 22.04 LTS / Debian 12 trở lên).</p>
+<p>Tài khoản miễn phí vẫn tải và chat bình thường trên ứng dụng máy tính, nhưng các tính năng nâng cao như Claude Code và Claude Cowork chỉ mở từ gói Pro trở lên. Trước khi bấm tải, cần chốt rõ bạn dùng chip nào trên Windows: máy chạy Intel/AMD chọn bản x64, máy chạy chip ARM như Snapdragon chọn bản Windows (arm64). Riêng máy Mac dùng chung một bản Universal cho cả chip Intel lẫn Apple Silicon nên không phải chọn.</p>
+<h2 id="so-hai-cach-cai-tren-windows-va-macos">So hai cách cài trên Windows và macOS</h2>
+<p>Trên Windows, bạn có hai đường cài đặt chính thức:</p>
+<ul>
+<li><strong>Chạy tệp ClaudeSetup.exe từ trang chủ</strong>: Cách này linh hoạt và đầy đủ nhất. Nếu muốn dùng tính năng Cowork, bạn bắt buộc phải chạy bộ cài này với quyền quản trị (Run as administrator) và máy phải bật sẵn Virtual Machine Platform.</li>
+<li><strong>Tải qua Microsoft Store</strong>: Cách này gọn, hợp với người chỉ cần chat cơ bản, không muốn tự quản lý tệp cài đặt rời, nhưng sẽ bị giới hạn nếu bạn cần can thiệp sâu vào quyền hệ thống cho Cowork.</li>
+</ul>
+<p>Trên macOS cũng có hai lựa chọn tương tự:</p>
+<ul>
+<li><strong>Tệp .dmg kéo thả</strong>: Dành cho người dùng cá nhân. Bạn chỉ việc mở tệp, kéo ứng dụng vào thư mục Applications rồi đăng nhập tài khoản.</li>
+<li><strong>Tệp .pkg</strong>: Dành cho quản trị viên triển khai hàng loạt trên nhiều máy, người dùng cá nhân không cần đụng tới định dạng này.</li>
+</ul>
+<p>Cả hai bản Windows và macOS đều tự động cập nhật ngay bên trong ứng dụng, nên cài xong một lần là dùng lâu dài. Riêng bản Linux beta phải cập nhật qua lệnh apt của hệ thống.</p>
+<h2 id="nhung-gioi-han-thuc-te-can-biet-truoc-khi-cai">Những giới hạn thực tế cần biết trước khi cài</h2>
+<p>Dù tiện hơn bản web nhờ nằm sẵn trên dock và có desktop extensions để đọc tệp cục bộ, Claude Desktop vẫn có vài điểm chưa trọn vẹn. Tính năng gọi nhanh (quick entry) từ bất kỳ ứng dụng nào hiện mới có trên macOS, người dùng Windows chưa dùng được. Ngoài ra, các cuộc trò chuyện và Projects đồng bộ giữa điện thoại, web và máy tính, nhưng các phiên Cowork chạy cục bộ thì nằm chết trên đúng chiếc máy đó, không mang sang thiết bị khác được.</p>
+<p>Nếu bạn đang dùng Linux bản beta và muốn bật Cowork, máy phải còn trống ít nhất 25 GB ổ cứng, có 8 GB RAM (riêng lúc chạy tính năng này đã chiếm 4 GB). Trong khi đó, phần chat thông thường không bị Anthropic áp mức RAM hay dung lượng tối thiểu cụ thể. Bạn có thể xem thêm hướng dẫn chi tiết về các mã lỗi khi cài đặt tại <a href="https://laptopspot.vn/claude-desktop-cach-tai-cai-dat-windows-macos/"><strong>LaptopSpot</strong></a> để đối chiếu nếu máy báo thiếu quyền.</p>
+<h2 id="checklist-kiem-tra-nhanh-truoc-khi-bam-tai">Checklist kiểm tra nhanh trước khi bấm tải</h2>
+<p>Để tránh mất công tải nhầm bản rồi phải gỡ ra cài lại, bạn rà nhanh 4 gạch đầu dòng này trước:</p>
+<ul>
+<li>Kiểm tra phiên bản hệ điều hành: tối thiểu Windows 10 hoặc macOS 13 Ventura.</li>
+<li>Xác định đúng kiến trúc chip nếu dùng Windows (x64 cho Intel/AMD, arm64 cho Snapdragon).</li>
+<li>Đảm bảo tài khoản Windows có quyền quản trị và đã bật Virtual Machine Platform nếu có ý định dùng Cowork.</li>
+<li>Chỉ tải từ claude.com/download hoặc Microsoft Store, tuyệt đối không lấy bộ cài từ các trang chia sẻ phần mềm bên thứ ba.</li>
+</ul>
+<p>Bạn đang dùng laptop Windows hay macOS, và có cần bật tính năng Cowork để xử lý tệp cục bộ không?</p>
+<p class="gia">Đăng ngày 14/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../mua-man-4k-tan-so-cao-dung-chi-nhin-mac-displayport-2-1-tren-laptop/">Mua màn 4K tần số cao đừng chỉ nhìn mác DisplayPort 2.1 trên laptop</a></li>
+<li><a href="../rtx-5050-laptop-nang-len-8gb-vram-nhung-dung-mua-nham-ban-bop-dien/">RTX 5050 Laptop nâng lên 8GB VRAM nhưng đừng mua nhầm bản bóp điện</a></li>
+<li><a href="../twinmotion-tren-laptop-doi-toi-8gb-vram-moi-mo-noi-path-tracer/">Twinmotion trên laptop đòi tới 8GB VRAM mới mở nổi Path tracer</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">L</span><h2 class="w-t">Lan</h2><p>Mình ghi lại các mẹo dùng laptop Windows 11, viết từng bước và có bảng đối chiếu.</p><a class="more" href="../../#ve-blog">Về blog</a></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-thiet-lap"><span>Thiết lập Windows</span></a></li><li><a href="../../#chu-de-phu-kien"><span>Phụ kiện</span></a></li><li><a href="../../#chu-de-ho-tro"><span>Hỗ trợ người thân</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p class="fn">Mẹo laptop hằng ngày</p><p>Blog cá nhân của Lan, ghi lại mẹo dùng laptop Windows 11 cho máy đời 2025 và 2026.</p><p class="sm">Năm 2026. Nội dung viết lại từ tài liệu công khai.</p></div></footer>
+</body>
+</html>
