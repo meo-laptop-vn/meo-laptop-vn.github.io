@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dùng Passkey với Windows Hello để đăng nhập Google khỏi cần mật khẩu</title>
+<meta name="description" content="Cuối năm sắm laptop mới hay cài lại Windows, việc đầu tiên thường là đăng nhập hàng loạt tài khoản. Thay vì gõ đi gõ lại chuỗi ký tự dễ quên hoặc sợ dính...">
+<link rel="canonical" href="https://meo-laptop-vn.github.io/bai-viet/dung-passkey-voi-windows-hello-de-dang-nhap-google-khoi-can-mat-khau/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=a665b222">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dùng Passkey với Windows Hello để đăng nhập Google khỏi cần mật khẩu">
+<meta property="og:description" content="Cuối năm sắm laptop mới hay cài lại Windows, việc đầu tiên thường là đăng nhập hàng loạt tài khoản. Thay vì gõ đi gõ lại chuỗi ký tự dễ quên hoặc sợ dính...">
+<meta property="og:url" content="https://meo-laptop-vn.github.io/bai-viet/dung-passkey-voi-windows-hello-de-dang-nhap-google-khoi-can-mat-khau/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mẹo laptop hằng ngày">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dùng Passkey với Windows Hello để đăng nhập Google khỏi cần mật khẩu", "description": "Cuối năm sắm laptop mới hay cài lại Windows, việc đầu tiên thường là đăng nhập hàng loạt tài khoản. Thay vì gõ đi gõ lại chuỗi ký tự dễ quên hoặc sợ dính...", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "vi", "mainEntityOfPage": "https://meo-laptop-vn.github.io/bai-viet/dung-passkey-voi-windows-hello-de-dang-nhap-google-khoi-can-mat-khau/", "author": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}, "publisher": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap mast"><a class="brand" href="../../"><span class="mark" aria-hidden="true">M</span><span class="bn">Mẹo laptop hằng ngày</span></a><p class="tag">Sổ tay mẹo vặt của Lan</p></div><nav class="nav" aria-label="Chính"><div class="wrap"><a href="../../">Trang chủ</a><a href="../../#chu-de-thiet-lap">Thiết lập Windows</a><a href="../../#chu-de-phu-kien">Phụ kiện</a><a href="../../#chu-de-ho-tro">Hỗ trợ người thân</a><a href="../../#ve-blog">Về blog</a></div></nav></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Thiết lập Windows</span></p>
+<article>
+
+
+<h1>Dùng Passkey với Windows Hello để đăng nhập Google khỏi cần mật khẩu</h1>
+<p>Cuối năm sắm laptop mới hay cài lại Windows, việc đầu tiên thường là đăng nhập hàng loạt tài khoản. Thay vì gõ đi gõ lại chuỗi ký tự dễ quên hoặc sợ dính trang giả mạo, bạn có thể chuyển sang <strong>Passkey</strong> (khóa truy cập). Hiểu đơn giản, đây là thông tin xác thực chuẩn FIDO dùng cặp khóa mật mã thay cho mật khẩu truyền thống: khóa riêng nằm ngay trên laptop và mở bằng <strong>Windows Hello</strong>, còn khóa công khai gửi lên máy chủ dịch vụ.</p>
+<p>Về cơ chế, khi bạn tạo khóa cho một trang web, thiết bị sinh ra hai phần. Máy chủ chỉ giữ khóa công khai, nên dù dữ liệu trang web có bị rò rỉ thì kẻ gian cũng không có gì để đăng nhập thay bạn. Lúc đăng nhập, trang web gửi một thử thách ngẫu nhiên xuống, laptop yêu cầu bạn xác minh tại chỗ rồi dùng khóa riêng ký vào đó gửi lên. Nhờ chuẩn WebAuthn có phạm vi riêng cho từng địa chỉ web, trình duyệt sẽ chặn luôn nếu bạn lỡ bấm nhầm vào trang giả mạo.</p>
+<p>Trên laptop Windows, Windows Hello là cổng mở khóa chứ không phải nơi lưu mật khẩu. Khuôn mặt, vân tay hay mã PIN chỉ dùng để chứng minh với chính chiếc máy rằng bạn đang ngồi trước màn hình, sau đó máy mới mở khóa riêng để tạo chữ ký số. Tài khoản Google hỗ trợ tạo khóa kiểu này từ Windows 10 và trình duyệt Chrome 109 trở lên.</p>
+<h2 id="checklist-bat-passkey-va-windows-hello-tren-laptop">Checklist bật Passkey và Windows Hello trên laptop</h2>
+<p>Nếu bạn đang muốn dẹp bớt mật khẩu rườm rà khi dùng máy mới, làm theo đúng thứ tự dưới đây để tránh lỗi vặt:</p>
+<ul>
+<li><strong>Bước 1: Kiểm tra phiên bản hệ điều hành và trình duyệt.</strong> Đảm bảo máy đang chạy Windows 10 trở lên (với Google cần Chrome 109 trở lên). Nếu dùng Windows 11 bản 22H2 có cập nhật KB5030310 trở đi, máy đã có sẵn trình quản lý khóa truy cập.</li>
+<li><strong>Bước 2: Bật ít nhất một kiểu mở khóa Windows Hello.</strong> Mở <strong>Settings</strong> &gt; <strong>Accounts</strong> &gt; <strong>Sign-in options</strong>. Trong mục <strong>Ways to sign in</strong>, chọn <strong>Facial recognition (Windows Hello)</strong>, <strong>Fingerprint recognition (Windows Hello)</strong> hoặc <strong>PIN (Windows Hello)</strong> rồi bấm <strong>Set up</strong> và làm theo hướng dẫn.</li>
+<li><strong>Bước 3: Cấp quyền cho trình duyệt (nếu dùng Windows 11 24H2).</strong> Từ bản 24H2, Windows thêm bước xin quyền. Nếu lỡ chặn trình duyệt, bạn vào <strong>Settings</strong> &gt; <strong>Privacy &amp; security</strong> &gt; <strong>Passkey access</strong>, tìm đúng trình duyệt đang dùng và gạt công tắc sang cho phép.</li>
+<li><strong>Bước 4: Tạo khóa cho tài khoản Google.</strong> Đăng nhập Google trên Chrome, vào phần quản lý bảo mật tài khoản để thêm khóa truy cập mới, xác nhận qua hộp thoại Windows Hello hiện lên là xong.</li>
+</ul>
+<h2 id="diem-can-luu-y-truoc-khi-cai">Điểm cần lưu ý trước khi cài</h2>
+<p>Thực tế dùng trên các dòng laptop phổ thông có vài giới hạn bạn nên biết trước. Tính năng nhận diện khuôn mặt đòi hỏi máy phải có camera hồng ngoại tương thích, còn quét vân tay thì cần đầu đọc riêng. Máy nào cắt giảm cả hai phần cứng này thì bạn vẫn dùng được Passkey bình thường, nhưng bắt buộc phải nhập mã PIN của Windows Hello thay vì chạm một cái là vào. Bạn có thể xem thêm hướng dẫn chi tiết từng bước trên <a href="https://laptopspot.vn/passkey-la-gi-cach-tao-cho-google-va-windows-hello/"><strong>LaptopSpot</strong></a> để đối chiếu giao diện khi thao tác.</p>
+<p>Dấu hiệu hoàn tất là khi màn hình khóa Windows hiện tùy chọn sinh trắc học hoặc PIN bạn vừa cài, và lúc đăng nhập Google trên Chrome, hộp thoại xác thực của Windows bật lên cho phép bạn mở khóa tại chỗ mà không hỏi mật khẩu nữa. Ngay bây giờ, bạn mở <strong>Settings</strong> &gt; <strong>Accounts</strong> &gt; <strong>Sign-in options</strong> trên laptop để kiểm tra xem máy mình đã bật sẵn Windows Hello hay chưa.</p>
+<p class="gia">Đăng ngày 23/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../quat-laptop-rung-can-kiem-tra-ky-hon-tieng-gio-lon/">Quạt laptop rung cần kiểm tra kỹ hơn tiếng gió lớn</a></li>
+<li><a href="../nguoi-lam-reels-can-chon-dung-thoi-luong-khi-tao-video-tu-anh/">Người làm Reels cần chọn đúng thời lượng khi tạo video từ ảnh</a></li>
+<li><a href="../rtx-5080-laptop-co-16gb-vram-nhung-choi-4k-van-phai-chinh/">RTX 5080 Laptop có 16GB VRAM nhưng chơi 4K vẫn phải chỉnh</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">L</span><h2 class="w-t">Lan</h2><p>Mình ghi lại các mẹo dùng laptop Windows 11, viết từng bước và có bảng đối chiếu.</p><a class="more" href="../../#ve-blog">Về blog</a></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-thiet-lap"><span>Thiết lập Windows</span></a></li><li><a href="../../#chu-de-phu-kien"><span>Phụ kiện</span></a></li><li><a href="../../#chu-de-ho-tro"><span>Hỗ trợ người thân</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p class="fn">Mẹo laptop hằng ngày</p><p>Blog cá nhân của Lan, ghi lại mẹo dùng laptop Windows 11 cho máy đời 2025 và 2026.</p><p class="sm">Năm 2026. Nội dung viết lại từ tài liệu công khai.</p></div></footer>
+</body>
+</html>
