@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laptop khựng vì ổ đĩa, soi bằng Resource Monitor thế nào?</title>
+<meta name="description" content="Laptop bỗng nhiên khựng lại, đèn ổ cứng nháy liên tục nhưng mở Task Manager chỉ thấy con số phần trăm chung chung. Để biết chính xác phần mềm nào đang...">
+<link rel="canonical" href="https://meo-laptop-vn.github.io/bai-viet/laptop-khung-vi-o-dia-soi-bang-resource-monitor-the-nao/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=a665b222">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Laptop khựng vì ổ đĩa, soi bằng Resource Monitor thế nào?">
+<meta property="og:description" content="Laptop bỗng nhiên khựng lại, đèn ổ cứng nháy liên tục nhưng mở Task Manager chỉ thấy con số phần trăm chung chung. Để biết chính xác phần mềm nào đang...">
+<meta property="og:url" content="https://meo-laptop-vn.github.io/bai-viet/laptop-khung-vi-o-dia-soi-bang-resource-monitor-the-nao/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mẹo laptop hằng ngày">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Laptop khựng vì ổ đĩa, soi bằng Resource Monitor thế nào?", "description": "Laptop bỗng nhiên khựng lại, đèn ổ cứng nháy liên tục nhưng mở Task Manager chỉ thấy con số phần trăm chung chung. Để biết chính xác phần mềm nào đang...", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "vi", "mainEntityOfPage": "https://meo-laptop-vn.github.io/bai-viet/laptop-khung-vi-o-dia-soi-bang-resource-monitor-the-nao/", "author": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}, "publisher": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap mast"><a class="brand" href="../../"><span class="mark" aria-hidden="true">M</span><span class="bn">Mẹo laptop hằng ngày</span></a><p class="tag">Sổ tay mẹo vặt của Lan</p></div><nav class="nav" aria-label="Chính"><div class="wrap"><a href="../../">Trang chủ</a><a href="../../#chu-de-thiet-lap">Thiết lập Windows</a><a href="../../#chu-de-phu-kien">Phụ kiện</a><a href="../../#chu-de-ho-tro">Hỗ trợ người thân</a><a href="../../#ve-blog">Về blog</a></div></nav></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Thiết lập Windows</span></p>
+<article>
+
+
+<h1>Laptop khựng vì ổ đĩa, soi bằng Resource Monitor thế nào?</h1>
+<p>Laptop bỗng nhiên khựng lại, đèn ổ cứng nháy liên tục nhưng mở Task Manager chỉ thấy con số phần trăm chung chung. Để biết chính xác phần mềm nào đang ngốn ổ đĩa, RAM hay mạng, bạn mở <strong>Resource Monitor</strong> (nhấn Windows + R, gõ `resmon.exe` rồi Enter). Công cụ có sẵn trên Windows này chỉ thẳng tên tiến trình qua cột <strong>Total (B/sec)</strong> ở tab Disk, tab Network và cột <strong>Working Set</strong> ở tab Memory.</p>
+<p>Khác với Task Manager chỉ báo mức độ nhiều hay ít, Resource Monitor bóc tách luôn tệp nào đang bị đọc ghi, độ trễ từng tệp là bao nhiêu và tiến trình đó đang kết nối tới địa chỉ máy chủ nào. Theo mốc tham khảo từ Microsoft, độ trễ đọc ghi dưới 15 ms là ổn, trên 25 ms là mức cảnh báo, còn vượt 50 ms kéo dài từ một phút trở lên là ổ đang quá tải.</p>
+<p>Dưới đây là ghi chú từng bước kiểm tra theo từng triệu chứng thực tế khi máy giật lag, để lần sau gặp lại chỉ việc mở ra đối chiếu.</p>
+<h2 id="den-o-cung-sang-lien-tuc-mo-ung-dung-bi-khung">Đèn ổ cứng sáng liên tục, mở ứng dụng bị khựng</h2>
+<ul>
+<li><strong>Kiểm gì trước:</strong> Vào tab <strong>Disk</strong>, mở bảng <strong>Processes with Disk Activity</strong> và bấm vào cột <strong>Total (B/sec)</strong> để đẩy tiến trình ngốn nhiều nhất lên trên cùng. Nhìn thêm hai cột <strong>Read (B/sec)</strong> và <strong>Write (B/sec)</strong> để biết máy đang đọc hay ghi nặng hơn.</li>
+<li><strong>Làm gì sau:</strong> Đừng vội tắt ngay, hãy ngồi nhìn khoảng một phút vì nhiều phần mềm chỉ đọc ghi dồn dập vài giây lúc mới khởi động. Nếu nó vẫn đứng đầu bảng, đánh dấu ô vuông cạnh tên tiến trình ở cột <strong>Image</strong> rồi kéo xuống bảng <strong>Disk Activity</strong> xem cột <strong>File</strong> và <strong>Response Time (ms)</strong>. Thấy đường dẫn nằm trong thư mục đồng bộ là do app đám mây, còn thấy tệp `pagefile.sys` xuất hiện nhiều nghĩa là máy đang thiếu RAM chứ không hẳn do ổ cứng yếu.</li>
+</ul>
+<h2 id="may-bao-o-cham-du-dung-luong-trong-con-nhieu">Máy báo ổ chậm dù dung lượng trống còn nhiều</h2>
+<ul>
+<li><strong>Kiểm gì trước:</strong> Vẫn ở bảng <strong>Disk Activity</strong>, đối chiếu cột <strong>Response Time (ms)</strong> với mốc 25 ms (cảnh báo) và 50 ms (nghiêm trọng). Sau đó mở bảng <strong>Storage</strong> bên dưới để xem <strong>Active Time (%)</strong> và <strong>Disk Queue Length</strong> (số yêu cầu đang xếp hàng chờ xử lý).</li>
+<li><strong>Làm gì sau:</strong> Các mốc độ trễ này vốn được Microsoft viết cho bộ đếm `Avg. Disk sec/Read` và `Avg. Disk sec/Write` trên Windows Server, nên trên laptop bạn chỉ dùng để tham khảo. Đỉnh nhọn ngắn vài giây là bình thường, chỉ cần xử lý khi độ trễ cao kéo dài liên tục trên một phút. Nếu độ trễ dưới 15 ms mà máy vẫn chậm, hãy chuyển hướng sang kiểm tra RAM hoặc CPU.</li>
+</ul>
+<h2 id="muon-theo-doi-mot-tien-trinh-cu-the-qua-nhieu-tab">Muốn theo dõi một tiến trình cụ thể qua nhiều tab</h2>
+<ul>
+<li><strong>Kiểm gì trước:</strong> Ở bảng đầu tiên của bất kỳ tab nào, tìm đúng tên tiến trình bạn nghi ngờ trong cột <strong>Image</strong>.</li>
+<li><strong>Làm gì sau:</strong> Đánh dấu vào ô vuông cạnh tên tiến trình đó. Toàn bộ các bảng còn lại sẽ tự lọc và chỉ hiện dữ liệu của đúng tiến trình này, kèm một dải màu cam dưới thanh tiêu đề để dễ nhận biết. Bộ lọc này ăn thông qua cả năm tab (Overview, CPU, Memory, Disk, Network). Xem xong nhớ bỏ dấu tích ở ô <strong>Image</strong> để danh sách đầy đủ hiện lại như cũ.</li>
+</ul>
+<h2 id="nhung-diem-can-de-chung-khi-dung-resource-monitor">Những điểm cần dè chừng khi dùng Resource Monitor</h2>
+<p>Dù chi tiết hơn Task Manager rất nhiều, công cụ này vẫn có hai điểm hơi bất tiện khi dùng thực tế mà <a href="https://laptopspot.vn/resource-monitor-tim-tien-trinh-ngon-o-dia-ram-mang/"><strong>LaptopSpot</strong></a> cũng có nhắc tới:</p>
+<ul>
+<li><strong>Chỉ ghi dữ liệu lúc đang mở:</strong> Phiên theo dõi chỉ chạy khi cửa sổ Resource Monitor còn hiện trên màn hình. Nếu bạn đóng lại rồi mới thấy máy lag thì không có lịch sử cũ để xem lại.</li>
+<li><strong>Nhớ cách sắp xếp cũ:</strong> Công cụ tự lưu lại tab và thứ tự sắp xếp của lần dùng trước. Lần sau mở lên, bạn có thể thấy bảng đang xếp ngược từ nhỏ đến lớn, phải bấm lại vào tiêu đề cột để đảo chiều.</li>
+</ul>
+<p>Nếu bạn vừa mở tab Disk trên máy mình lên và đánh dấu vào tiến trình đứng đầu bảng, trong cột <strong>File</strong> của bảng <strong>Disk Activity</strong> đang hiện tên tệp dự án của bạn hay tệp `pagefile.sys`?</p>
+<p class="gia">Đăng ngày 26/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../bit-lo-thong-gio-day-laptop-chip-cham-100-c-roi-sao-nua/">Bịt lỗ thông gió đáy laptop, chip chạm 100°C rồi sao nữa?</a></li>
+<li><a href="../dung-passkey-voi-windows-hello-de-dang-nhap-google-khoi-can-mat-khau/">Dùng Passkey với Windows Hello để đăng nhập Google khỏi cần mật khẩu</a></li>
+<li><a href="../quat-laptop-rung-can-kiem-tra-ky-hon-tieng-gio-lon/">Quạt laptop rung cần kiểm tra kỹ hơn tiếng gió lớn</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">L</span><h2 class="w-t">Lan</h2><p>Mình ghi lại các mẹo dùng laptop Windows 11, viết từng bước và có bảng đối chiếu.</p><a class="more" href="../../#ve-blog">Về blog</a></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-thiet-lap"><span>Thiết lập Windows</span></a></li><li><a href="../../#chu-de-phu-kien"><span>Phụ kiện</span></a></li><li><a href="../../#chu-de-ho-tro"><span>Hỗ trợ người thân</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p class="fn">Mẹo laptop hằng ngày</p><p>Blog cá nhân của Lan, ghi lại mẹo dùng laptop Windows 11 cho máy đời 2025 và 2026.</p><p class="sm">Năm 2026. Nội dung viết lại từ tài liệu công khai.</p></div></footer>
+</body>
+</html>
