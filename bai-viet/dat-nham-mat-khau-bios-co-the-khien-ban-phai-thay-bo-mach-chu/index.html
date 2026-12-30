@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đặt nhầm mật khẩu BIOS có thể khiến bạn phải thay bo mạch chủ</title>
+<meta name="description" content="Nhiều người hay truyền tai nhau rằng cứ vào BIOS đặt hết các loại mật khẩu cho chắc ăn. Thực tế, đặt bừa mà không hiểu từng mục chặn cái gì rất dễ tự khóa...">
+<link rel="canonical" href="https://meo-laptop-vn.github.io/bai-viet/dat-nham-mat-khau-bios-co-the-khien-ban-phai-thay-bo-mach-chu/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css?v=a665b222">
+<!--seo-->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Đặt nhầm mật khẩu BIOS có thể khiến bạn phải thay bo mạch chủ">
+<meta property="og:description" content="Nhiều người hay truyền tai nhau rằng cứ vào BIOS đặt hết các loại mật khẩu cho chắc ăn. Thực tế, đặt bừa mà không hiểu từng mục chặn cái gì rất dễ tự khóa...">
+<meta property="og:url" content="https://meo-laptop-vn.github.io/bai-viet/dat-nham-mat-khau-bios-co-the-khien-ban-phai-thay-bo-mach-chu/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mẹo laptop hằng ngày">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Đặt nhầm mật khẩu BIOS có thể khiến bạn phải thay bo mạch chủ", "description": "Nhiều người hay truyền tai nhau rằng cứ vào BIOS đặt hết các loại mật khẩu cho chắc ăn. Thực tế, đặt bừa mà không hiểu từng mục chặn cái gì rất dễ tự khóa...", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "inLanguage": "vi", "mainEntityOfPage": "https://meo-laptop-vn.github.io/bai-viet/dat-nham-mat-khau-bios-co-the-khien-ban-phai-thay-bo-mach-chu/", "author": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}, "publisher": {"@type": "Organization", "name": "Mẹo laptop hằng ngày"}}</script>
+<!--/seo-->
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+<header class="top"><div class="wrap mast"><a class="brand" href="../../"><span class="mark" aria-hidden="true">M</span><span class="bn">Mẹo laptop hằng ngày</span></a><p class="tag">Sổ tay mẹo vặt của Lan</p></div><nav class="nav" aria-label="Chính"><div class="wrap"><a href="../../">Trang chủ</a><a href="../../#chu-de-thiet-lap">Thiết lập Windows</a><a href="../../#chu-de-phu-kien">Phụ kiện</a><a href="../../#chu-de-ho-tro">Hỗ trợ người thân</a><a href="../../#ve-blog">Về blog</a></div></nav></header>
+<div class="wrap lay"><main id="main" class="col post">
+<p class="crumb"><a href="../../">Trang chủ</a><span aria-hidden="true"> / </span><span>Thiết lập Windows</span></p>
+<article>
+
+
+<h1>Đặt nhầm mật khẩu BIOS có thể khiến bạn phải thay bo mạch chủ</h1>
+<p>Nhiều người hay truyền tai nhau rằng cứ vào BIOS đặt hết các loại mật khẩu cho chắc ăn. Thực tế, đặt bừa mà không hiểu từng mục chặn cái gì rất dễ tự khóa chân mình. Ba loại mật khẩu phổ biến nhất trong BIOS hoạt động hoàn toàn độc lập: <strong>Supervisor Password</strong> chặn việc sửa cấu hình máy, <strong>User</strong> (hoặc Power-on) chặn quyền bật máy, còn <strong>HDD Password</strong> khóa thẳng dữ liệu nằm trên ổ cứng.</p>
+<p>Nói cách khác, đặt Supervisor chỉ giúp bạn giữ nguyên các cài đặt bên trong BIOS, máy vẫn vào Windows bình thường. Muốn người lạ không mở được máy ngay từ lúc bấm nút nguồn, bạn phải dùng User hoặc Power-on Password. Còn nếu sợ kẻ gian tháo ổ cứng mang sang máy khác đọc trộm dữ liệu, chỉ có HDD Password (trên máy dùng SSD NVMe thường gọi là NVMe Password) mới giải quyết được.</p>
+<p>Khi cần bảo vệ laptop, bạn thường đứng trước hai cách làm: khóa cổng từ ngoài bằng Power-on/Supervisor, hoặc khóa két sắt bên trong bằng HDD Password.</p>
+<h2 id="cach-1-khoa-cau-hinh-va-quyen-bat-may-supervisor-va-user">Cách 1: Khóa cấu hình và quyền bật máy (Supervisor và User)</h2>
+<p>Cách này nhanh gọn, hợp với người hay cho mượn máy hoặc chỉ cần ngăn người khác táy máy vào cài đặt hệ thống. Trên các dòng như ThinkPad P1 Gen 8, nếu chỉ đặt Supervisor Password, người không biết mật khẩu vẫn nhấn Enter để vào xem BIOS được, nhưng không sửa được gì. Bạn có thể xem thêm bảng đối chiếu tên gọi giữa các hãng trên <a href="https://laptopspot.vn/mat-khau-bios-supervisor-user-hdd-khac-nhau-o-dau/"><strong>laptopspot.vn</strong></a> để tránh bấm nhầm mục, vì Dell gọi khóa bật máy là System Password, HP gọi là Power-on password, còn ASUS lại dùng chữ User Password.</p>
+<p>Tuy nhiên, cách này có hai điểm yếu rất rõ:</p>
+<ul>
+<li><strong>Không bảo vệ được dữ liệu nếu mất ổ:</strong> Chỉ đặt Supervisor Password thì dữ liệu vẫn lộ như thường nếu ổ cứng bị tháo ra và chưa mã hóa.</li>
+<li><strong>Lỗ hổng khi gập máy (Sleep):</strong> Theo tài liệu của Lenovo, laptop ThinkPad không hỏi lại mật khẩu BIOS khi thức dậy từ chế độ ngủ. Nếu bạn chỉ gập máy mang đi thay vì tắt hẳn, lớp khóa bật máy coi như chưa kích hoạt.</li>
+<li><strong>Dễ nhầm quyền trên máy ASUS:</strong> Nếu chỉ đặt mỗi User Password trên máy ASUS, nó tự biến thành mật khẩu khởi động kèm quyền quản trị BIOS. Muốn người mượn máy chỉ xem mà không sửa được, bạn phải đặt cả Administrator Password lẫn User Password.</li>
+</ul>
+<h2 id="cach-2-khoa-thang-o-luu-tru-hdd-nvme-password">Cách 2: Khóa thẳng ổ lưu trữ (HDD / NVMe Password)</h2>
+<p>Cách này bền và chặt hơn hẳn về mặt dữ liệu, hợp với người chứa tài liệu nhạy cảm trên máy. Mật khẩu gắn trực tiếp vào ổ cứng hoặc SSD NVMe (trên HP dòng doanh nghiệp gọi là DriveLock, Lenovo Legion gọi là Hard Disk Password). Dù ổ có bị tháo ra cắm sang laptop khác, dữ liệu bên trong vẫn đóng kín.</p>
+<p>Nhưng cái giá phải trả nếu quên mật khẩu lại cực kỳ đắt. Theo ghi nhận từ Lenovo, quên mật khẩu ổ cứng đồng nghĩa với việc không thể khôi phục dữ liệu. Tương tự, nếu lỡ quên Supervisor Password trên các dòng máy này, giải pháp duy nhất là thay cả bo mạch chủ.</p>
+<h2 id="ghi-chu-nhanh-truoc-khi-dat-mat-khau-bios">Ghi chú nhanh trước khi đặt mật khẩu BIOS</h2>
+<p>Nếu quyết định đụng vào khu vực này, bạn nên làm theo mấy bước sau để tránh rắc rối:</p>
+<ul>
+<li><strong>Đọc kỹ mô tả cạnh tên mục:</strong> Mỗi hãng đặt một tên khác nhau, đừng thấy chữ quen mắt là nhập ngay.</li>
+<li><strong>Ghi chép lại mật khẩu ra nơi an toàn:</strong> Quên mật khẩu Windows còn cài lại được, quên mật khẩu BIOS là mất trắng dữ liệu hoặc tốn tiền thay linh kiện.</li>
+<li><strong>Cách vào BIOS khi bấm phím không kịp:</strong> Thay vì canh me bấm F1 (ThinkPad), F2 (Legion, Dell, ASUS) hay F10 (HP), bạn cứ vào Windows 11, mở <strong>Settings &gt; System &gt; Recovery</strong>, chọn <strong>Restart now</strong> ở dòng Advanced startup, rồi đi tiếp <strong>Troubleshoot &gt; Advanced options &gt; UEFI Firmware Settings &gt; Restart</strong>.</li>
+</ul>
+<p>Tùy vào việc bạn sợ người khác chỉnh máy hay sợ mất dữ liệu mà chọn đúng một lớp khóa vừa đủ dùng, đừng bật tràn lan rồi tự rước họa vào thân.</p>
+<p class="gia">Đăng ngày 30/12/2026</p>
+</article>
+<!--related-->
+<aside class="lq">
+<h2 class="lq-t">Bài cùng chủ đề</h2>
+<ul>
+<li><a href="../cai-steamos-tren-laptop-dung-chip-amd-do-cuc-hon-may-co-card-nvidia/">Cài SteamOS trên laptop dùng chip AMD đỡ cực hơn máy có card NVIDIA</a></li>
+<li><a href="../sinh-vien-ky-thuat-chon-laptop-chay-matlab-ban-moi-can-cau-hinh-nao/">Sinh viên kỹ thuật chọn laptop chạy MATLAB bản mới cần cấu hình nào?</a></li>
+<li><a href="../handoff-tren-macbook-tit-ngom-phan-lon-do-khoa-iphone-hoac-thieu-wi-fi/">Handoff trên MacBook tịt ngóm phần lớn do khóa iPhone hoặc thiếu Wi-Fi</a></li>
+</ul>
+</aside>
+<!--/related-->
+</main>
+<aside class="side"><section class="w w-about"><span class="av" aria-hidden="true">L</span><h2 class="w-t">Lan</h2><p>Mình ghi lại các mẹo dùng laptop Windows 11, viết từng bước và có bảng đối chiếu.</p><a class="more" href="../../#ve-blog">Về blog</a></section><section class="w w-cats"><h2 class="w-t">Chủ đề</h2><ul><li><a href="../../#chu-de-thiet-lap"><span>Thiết lập Windows</span></a></li><li><a href="../../#chu-de-phu-kien"><span>Phụ kiện</span></a></li><li><a href="../../#chu-de-ho-tro"><span>Hỗ trợ người thân</span></a></li></ul></section></aside></div>
+<footer class="foot"><div class="wrap fo"><p class="fn">Mẹo laptop hằng ngày</p><p>Blog cá nhân của Lan, ghi lại mẹo dùng laptop Windows 11 cho máy đời 2025 và 2026.</p><p class="sm">Năm 2026. Nội dung viết lại từ tài liệu công khai.</p></div></footer>
+</body>
+</html>
